@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary: #EAB308;
+  --color-primary-hover: #CA8A04;
+  --color-on-primary: #1C1917;
+  --color-header-bg: #1F1A14;
+  --color-header-text: #FEFCE8;
+  --color-accent-dark: #B45309;
+  --color-soft-bg: #FEF9C3;
+  --color-soft-border: #FDE68A;
+  --color-page-bg: #FFFDF5;
+  --color-card-bg: #FFFFFF;
+  --color-text: #1C1917;
+  --color-text-muted: #57534E;
+  --color-online-dot: #FACC15;
+  --color-error: #DC2626;
+  --color-error-bg: #FEF2F2;
+  --color-error-border: #FECACA;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--color-page-bg);
+    color: var(--color-text);
+    overscroll-behavior-y: contain;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  input[type="checkbox"] {
+    accent-color: var(--color-primary);
+  }
+}
+
+.safe-top {
+  padding-top: max(env(safe-area-inset-top, 0px), 10px);
+}
+
+.safe-bottom {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.tap-target {
+  min-height: 44px;
+  min-width: 44px;
+}
+
+.phone-scrollbar::-webkit-scrollbar {
+  width: 5px;
+}
+
+.phone-scrollbar::-webkit-scrollbar-thumb {
+  background-color: rgba(180, 83, 9, 0.3);
+  border-radius: 9999px;
+}

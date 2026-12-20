@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+  <rect width="192" height="192" rx="40" fill="#1F1A14"/>
+  <circle cx="96" cy="76" r="34" fill="#FEF9C3"/>
+  <path d="M96 52 L103 70 L122 70 L107 81 L113 99 L96 88 L79 99 L85 81 L70 70 L89 70 Z" fill="#EAB308"/>
+  <path d="M44 146 C44 118 148 118 148 146" fill="none" stroke="#FACC15" stroke-width="14" stroke-linecap="round"/>
+  <text x="96" y="172" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#FEFCE8">UdyamSaathi</text>
+</svg>

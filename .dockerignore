@@ -1,0 +1,56 @@
+# Secrets & Environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.*
+
+# Local Databases & User Data
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite*
+instance/
+backend/instance/
+backups/
+*.bak
+exports/
+*export*.json
+user_data*.json
+
+# Logs & Temp Files
+*.log
+*.pid
+tmp/
+temp/
+.tmp/
+
+# Python & Node Artifacts
+.venv/
+venv/
+env/
+backend/.venv/
+backend/venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Git, Tests & Local Scripts
+.git/
+.gitignore
+tests/
+backend/tests/
+start_app.bat
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
